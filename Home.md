@@ -1,0 +1,3 @@
+# Reliable MD
+
+Riliable molecular dynamics (MD) is a new MD simulation approach that significantly enhances the robustness of simulation prediction, with the consideration of model-form and parameter uncertainty in MD. The major source of model-form uncertainty in MD is the interatomic potential. Most of interatomic potentials in MD are derived empirically with data fitting. Choosing a particular functional form of a potential has introduced uncertainty into MD simulation, given the lack of perfect knowledge of the physical system. 
